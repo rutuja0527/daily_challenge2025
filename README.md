@@ -1,1 +1,1 @@
-# daily_challenge
+# java_challenge
